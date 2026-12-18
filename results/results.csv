@@ -1,0 +1,7 @@
+id,label,realization_pct,gross_dc_mw,net_grid_dc_mw,new_peak_mw,reserve_margin_pct,avg_pool_cad_mwh,eea3_hours,added_co2_mt,verdict
+0_base,0% (Baseline),0.0,0,0,13760,20.6,32.0,0,0.00,adequate
+6_cap,6.1% (1,200 MW Interim Cap),6.1,1199,810,14570,13.9,34.7,0,2.91,adequate
+12_cpl,12.2% (2,383 MW Formal CPL),12.2,2383,1609,15369,8.0,38.5,0,5.78,tight-reserve
+20_def,20% (3,913 MW Default),20.0,3913,2641,16401,1.2,64.8,0,9.49,tight-reserve
+35_high,35% (6,848 MW),35.0,6848,4622,18382,-9.7,320.0,1752,15.55,grid-deficit
+50_stress,50% (9,783 MW),50.0,9783,6603,20363,-18.5,665.5,4818,19.12,grid-deficit

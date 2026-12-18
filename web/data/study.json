@@ -1,0 +1,678 @@
+{
+  "study": "alberta-datacenter-grid-queue",
+  "ab_grid": {
+    "peak_load_mw": 13760,
+    "base_load_mw": 10030,
+    "historic_peak_record_mw": 12800,
+    "aeso_interim_cap_mw": 1200,
+    "alberta_dc_interest_mw": 19565,
+    "capacity_by_fuel_mw": {
+      "gas": 12680,
+      "wind": 5100,
+      "solar": 1750,
+      "hydro": 895,
+      "biomass": 440,
+      "bess": 210
+    }
+  },
+  "monthly_history": [
+    {
+      "ym": "2023-01",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-02",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-03",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-04",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-05",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-06",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-07",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-08",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-09",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-10",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2023-12",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-01",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-02",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-03",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-04",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-05",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-06",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-07",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-08",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-09",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-10",
+      "data_load_count": 0,
+      "data_load_dts_mw": 0.0,
+      "total_dts_mw": 0.0,
+      "total_sts_mw": 0.0,
+      "gas_sts_mw": 0.0,
+      "solar_sts_mw": 0.0,
+      "bess_sts_mw": 0.0
+    },
+    {
+      "ym": "2024-11",
+      "data_load_count": 12,
+      "data_load_dts_mw": 6455.0,
+      "total_dts_mw": 8061.4,
+      "total_sts_mw": 11064.4,
+      "gas_sts_mw": 1872.2,
+      "solar_sts_mw": 6327.6,
+      "bess_sts_mw": 705.9
+    },
+    {
+      "ym": "2025-01",
+      "data_load_count": 12,
+      "data_load_dts_mw": 7800.0,
+      "total_dts_mw": 9685.4,
+      "total_sts_mw": 16248.9,
+      "gas_sts_mw": 3157.5,
+      "solar_sts_mw": 9440.7,
+      "bess_sts_mw": 1198.8
+    },
+    {
+      "ym": "2025-02",
+      "data_load_count": 15,
+      "data_load_dts_mw": 10014.0,
+      "total_dts_mw": 12306.7,
+      "total_sts_mw": 16369.7,
+      "gas_sts_mw": 3053.5,
+      "solar_sts_mw": 9665.4,
+      "bess_sts_mw": 1198.8
+    },
+    {
+      "ym": "2025-03",
+      "data_load_count": 18,
+      "data_load_dts_mw": 10975.0,
+      "total_dts_mw": 13602.5,
+      "total_sts_mw": 16108.8,
+      "gas_sts_mw": 3261.4,
+      "solar_sts_mw": 9772.7,
+      "bess_sts_mw": 1198.8
+    },
+    {
+      "ym": "2025-04",
+      "data_load_count": 16,
+      "data_load_dts_mw": 8975.0,
+      "total_dts_mw": 11259.9,
+      "total_sts_mw": 16216.2,
+      "gas_sts_mw": 3370.3,
+      "solar_sts_mw": 9765.6,
+      "bess_sts_mw": 1198.8
+    },
+    {
+      "ym": "2025-05",
+      "data_load_count": 23,
+      "data_load_dts_mw": 13170.0,
+      "total_dts_mw": 15258.1,
+      "total_sts_mw": 14907.2,
+      "gas_sts_mw": 3361.0,
+      "solar_sts_mw": 8727.0,
+      "bess_sts_mw": 1306.9
+    },
+    {
+      "ym": "2025-06",
+      "data_load_count": 23,
+      "data_load_dts_mw": 13170.0,
+      "total_dts_mw": 15184.3,
+      "total_sts_mw": 14416.4,
+      "gas_sts_mw": 3151.2,
+      "solar_sts_mw": 8521.0,
+      "bess_sts_mw": 1381.9
+    },
+    {
+      "ym": "2025-07",
+      "data_load_count": 24,
+      "data_load_dts_mw": 13470.0,
+      "total_dts_mw": 15601.3,
+      "total_sts_mw": 14044.5,
+      "gas_sts_mw": 3097.0,
+      "solar_sts_mw": 8503.3,
+      "bess_sts_mw": 1381.9
+    },
+    {
+      "ym": "2025-08",
+      "data_load_count": 27,
+      "data_load_dts_mw": 16520.0,
+      "total_dts_mw": 18631.6,
+      "total_sts_mw": 14278.9,
+      "gas_sts_mw": 3117.5,
+      "solar_sts_mw": 8717.2,
+      "bess_sts_mw": 1381.9
+    },
+    {
+      "ym": "2025-09",
+      "data_load_count": 28,
+      "data_load_dts_mw": 17076.9,
+      "total_dts_mw": 18940.9,
+      "total_sts_mw": 13713.8,
+      "gas_sts_mw": 3024.0,
+      "solar_sts_mw": 8311.5,
+      "bess_sts_mw": 1316.0
+    },
+    {
+      "ym": "2025-10",
+      "data_load_count": 31,
+      "data_load_dts_mw": 18352.3,
+      "total_dts_mw": 20380.3,
+      "total_sts_mw": 12895.2,
+      "gas_sts_mw": 3144.0,
+      "solar_sts_mw": 7492.9,
+      "bess_sts_mw": 1196.0
+    },
+    {
+      "ym": "2025-11",
+      "data_load_count": 7,
+      "data_load_dts_mw": 1444.3,
+      "total_dts_mw": 2910.3,
+      "total_sts_mw": 13478.2,
+      "gas_sts_mw": 3134.7,
+      "solar_sts_mw": 8095.2,
+      "bess_sts_mw": 1186.0
+    },
+    {
+      "ym": "2025-12",
+      "data_load_count": 8,
+      "data_load_dts_mw": 1519.2,
+      "total_dts_mw": 2943.6,
+      "total_sts_mw": 12177.4,
+      "gas_sts_mw": 2662.6,
+      "solar_sts_mw": 7683.5,
+      "bess_sts_mw": 1186.0
+    },
+    {
+      "ym": "2026-01",
+      "data_load_count": 8,
+      "data_load_dts_mw": 1519.2,
+      "total_dts_mw": 2891.1,
+      "total_sts_mw": 11431.0,
+      "gas_sts_mw": 2662.6,
+      "solar_sts_mw": 7187.1,
+      "bess_sts_mw": 1186.0
+    },
+    {
+      "ym": "2026-02",
+      "data_load_count": 10,
+      "data_load_dts_mw": 1669.0,
+      "total_dts_mw": 3086.9,
+      "total_sts_mw": 11520.1,
+      "gas_sts_mw": 2637.6,
+      "solar_sts_mw": 7173.5,
+      "bess_sts_mw": 1186.0
+    },
+    {
+      "ym": "2026-03",
+      "data_load_count": 10,
+      "data_load_dts_mw": 1669.0,
+      "total_dts_mw": 3720.4,
+      "total_sts_mw": 15601.2,
+      "gas_sts_mw": 5448.6,
+      "solar_sts_mw": 7605.7,
+      "bess_sts_mw": 1795.6
+    },
+    {
+      "ym": "2026-04",
+      "data_load_count": 10,
+      "data_load_dts_mw": 1669.0,
+      "total_dts_mw": 3720.6,
+      "total_sts_mw": 14922.2,
+      "gas_sts_mw": 5434.0,
+      "solar_sts_mw": 6941.3,
+      "bess_sts_mw": 1795.6
+    },
+    {
+      "ym": "2026-05",
+      "data_load_count": 12,
+      "data_load_dts_mw": 1843.9,
+      "total_dts_mw": 4117.9,
+      "total_sts_mw": 14772.0,
+      "gas_sts_mw": 5420.1,
+      "solar_sts_mw": 6805.0,
+      "bess_sts_mw": 1795.6
+    },
+    {
+      "ym": "2026-06",
+      "data_load_count": 12,
+      "data_load_dts_mw": 1843.7,
+      "total_dts_mw": 3979.1,
+      "total_sts_mw": 14499.8,
+      "gas_sts_mw": 5415.2,
+      "solar_sts_mw": 6334.7,
+      "bess_sts_mw": 1995.6
+    },
+    {
+      "ym": "2026-07",
+      "data_load_count": 12,
+      "data_load_dts_mw": 1774.3,
+      "total_dts_mw": 3819.3,
+      "total_sts_mw": 13892.2,
+      "gas_sts_mw": 5248.6,
+      "solar_sts_mw": 6239.7,
+      "bess_sts_mw": 1649.6
+    },
+    {
+      "ym": "2026-08",
+      "data_load_count": 13,
+      "data_load_dts_mw": 1849.2,
+      "total_dts_mw": 3894.6,
+      "total_sts_mw": 13812.6,
+      "gas_sts_mw": 5232.5,
+      "solar_sts_mw": 6176.2,
+      "bess_sts_mw": 1649.6
+    },
+    {
+      "ym": "2026-09",
+      "data_load_count": 15,
+      "data_load_dts_mw": 1754.1,
+      "total_dts_mw": 3901.8,
+      "total_sts_mw": 13799.6,
+      "gas_sts_mw": 5237.5,
+      "solar_sts_mw": 6158.2,
+      "bess_sts_mw": 1649.6
+    },
+    {
+      "ym": "2026-10",
+      "data_load_count": 16,
+      "data_load_dts_mw": 1827.0,
+      "total_dts_mw": 3870.4,
+      "total_sts_mw": 13558.2,
+      "gas_sts_mw": 5293.5,
+      "solar_sts_mw": 6110.8,
+      "bess_sts_mw": 1649.6
+    },
+    {
+      "ym": "2026-11",
+      "data_load_count": 23,
+      "data_load_dts_mw": 2224.3,
+      "total_dts_mw": 4368.7,
+      "total_sts_mw": 13382.2,
+      "gas_sts_mw": 5226.5,
+      "solar_sts_mw": 6001.8,
+      "bess_sts_mw": 1649.6
+    },
+    {
+      "ym": "2026-12",
+      "data_load_count": 26,
+      "data_load_dts_mw": 2382.8,
+      "total_dts_mw": 4526.7,
+      "total_sts_mw": 13273.2,
+      "gas_sts_mw": 5245.3,
+      "solar_sts_mw": 5889.3,
+      "bess_sts_mw": 1646.6
+    }
+  ],
+  "dec2026_data_load_projects": [
+    {
+      "name": "P2936 Greenlight Data Center (GLDC) Load Phase 1.1",
+      "area": "33-Fort Saskatchewan",
+      "stage": "2",
+      "dts_mw": 970.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P2952 North Calgary One Data Centre MPC Load",
+      "area": "06-Calgary",
+      "stage": "2",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P2953 North Calgary Two Data Centre MPC Load",
+      "area": "06-Calgary",
+      "stage": "2",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3077 Calgary Enterprise A.I. Load",
+      "area": "06-Calgary",
+      "stage": "2",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3078 Calgary A.I. Centre Load",
+      "area": "06-Calgary",
+      "stage": "2",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3079 Captus Load",
+      "area": "55-Glenwood",
+      "stage": "3",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3114 Banshee Data MPC Load",
+      "area": "29-Hinton/Edson",
+      "stage": "3",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3157 Clearwater Technology Park Data Load",
+      "area": "06-Calgary",
+      "stage": "2",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3174 Sovereign Cloud Data Load",
+      "area": "60-Edmonton",
+      "stage": "2",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3227 Sheerness Data Load",
+      "area": "43-Sheerness",
+      "stage": "1",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3338 Clearwater Area Data Load",
+      "area": "25-Fort McMurray",
+      "stage": "1",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3340 Sagebrush Data Load",
+      "area": "47-Brooks",
+      "stage": "1",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3353 EA Link Data Load",
+      "area": "33-Fort Saskatchewan",
+      "stage": "1",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3361 Northpoint Data Load",
+      "area": "06-Calgary",
+      "stage": "1",
+      "dts_mw": 74.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3348 Vulcan Data Load",
+      "area": "49-Stavely",
+      "stage": "1",
+      "dts_mw": 74.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3349 High River Data Load",
+      "area": "53-Fort Macleod",
+      "stage": "1",
+      "dts_mw": 74.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3350 Fulton Data Load",
+      "area": "46-High River",
+      "stage": "1",
+      "dts_mw": 74.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3216 Georgetown Data Load",
+      "area": "45-Strathmore/Blackie",
+      "stage": "1",
+      "dts_mw": 72.9,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3236 AEC Mill 844S Data Load",
+      "area": "21-High Prairie",
+      "stage": "1",
+      "dts_mw": 60.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3347 Brooks Area Data Load",
+      "area": "47-Brooks",
+      "stage": "1",
+      "dts_mw": 40.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3342 Brooks 121S Data Load",
+      "area": "47-Brooks",
+      "stage": "1",
+      "dts_mw": 18.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3343 West Brooks 28S Data Load",
+      "area": "47-Brooks",
+      "stage": "1",
+      "dts_mw": 12.5,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3344 Nisku 149S Contract Change",
+      "area": "60-Edmonton",
+      "stage": "1",
+      "dts_mw": 8.7,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3126 Sollair Load",
+      "area": "57-Airdrie",
+      "stage": "2",
+      "dts_mw": 5.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3141 Opal Data Load",
+      "area": "24-Fox Creek",
+      "stage": "1",
+      "dts_mw": 0.0,
+      "sts_mw": 0.0
+    },
+    {
+      "name": "P3248 Banshee MPC Data Load Reliability",
+      "area": "29-Hinton/Edson",
+      "stage": "1",
+      "dts_mw": 0.0,
+      "sts_mw": 0.0
+    }
+  ],
+  "sources": [
+    {
+      "label": "AESO Monthly Connection Project List (46 xlsx snapshots)",
+      "detail": "Archived Jan 2023 \u2013 Dec 2026 monthly Excel queues: active DTS load (2,382.8 MW Data Load across 26 formal CPL projects in Dec 2026) and STS supply."
+    },
+    {
+      "label": "Government of Alberta / AESO Data Centre Allocation Policy (Jul 2026)",
+      "detail": "~19,565 MW total large-load data-centre interest against ~12,800\u201313,760 MW system peak demand and the 1,200 MW Phase 1 interim limit."
+    },
+    {
+      "label": "Western Canada Grid Dataset (canada_grid.json)",
+      "detail": "Alberta dispatch stack: 12,680 MW natural gas (cogen/CCGT/SCGT), 5,100 MW wind, 1,750 MW solar, 895 MW hydro, 440 MW biomass, 210 MW BESS."
+    }
+  ]
+}
